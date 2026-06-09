@@ -1,0 +1,61 @@
+# ── Environment & Secrets ──────────────────────
+.env
+*.json
+!package.json
+
+# ── Google Service Account Credentials ─────────
+gen-lang-client-*.json
+service-account*.json
+*-credentials.json
+
+# ── Virtual Environment ─────────────────────────
+.venv/
+venv/
+env/
+.Python
+
+# ── Python Cache ────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# ── Database (contains personal application data) ─
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Personal Resume Files ───────────────────────
+storage/master_resume.docx
+storage/tailored_resumes/
+storage/error_graph.json
+storage/live_screenshots/
+
+# ── Logs & Screenshots ──────────────────────────
+logs/*.png
+logs/*.log
+logs/live_screenshots/
+
+# ── IDE ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Build / Dist ─────────────────────────────────
+dist/
+build/
+*.egg-info/
+
+# ── Jupyter ─────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Claude Dev ──────────────────────────────────
+.claude/
